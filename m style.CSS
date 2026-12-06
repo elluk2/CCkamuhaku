@@ -95,6 +95,12 @@ display: flex;
    
   }
 
+#quick-services img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
   /* -------------------
      Kampusuutiset ja tapahtumat
   ------------------- */
